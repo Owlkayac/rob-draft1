@@ -1,0 +1,7 @@
+# ツールの版を固定するファイル(Rokit というツール管理ソフトが読む)
+# 全員が同じ版の Rojo を使うための設定。Rokit: https://github.com/rojo-rbx/rokit
+# 版を上げるときは、公式リリース https://github.com/rojo-rbx/rojo/releases で確認してから書き換える。
+# 注意: Studio側のRojoプラグインも、この版に合わせる(版が違うと同期できないことがある)。
+
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"

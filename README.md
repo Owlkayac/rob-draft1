@@ -6,6 +6,8 @@ Claude Code(AIの開発チーム)と一緒に、小さく作って育てます�
 ## 必要なもの
 - Roblox Studio(制作ツール、無料)
 - Rojo(コードとStudioをつなぐ同期ツール): https://rojo.space/
+  - 版は `rokit.toml` で 7.7.1 に固定しています。Rokit(ツール管理ソフト、https://github.com/rojo-rbx/rokit)を入れて、リポジトリ内で `rokit install` を実行すると、同じ版が入ります。
+  - Studio側のRojoプラグインも、同じ版(7.7.1)にしてください。
 - Claude Code
 
 ## はじめかた
